@@ -16,35 +16,62 @@
 
 <br>
 
-
 <div align="center">
   <h3>Building scalable systems and full-stack experiences.</h3>
   <p>
     Computer Science student focused on full-stack development, backend engineering,
-    and continuously learning things that i find interesting.
+    and continuously learning things that I find interesting.
   </p>
 </div>
 
 <br>
 
+## 🚀 Featured Projects
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/Miqu3lla/cospheria">🎭 Cospheria</a>
+      </h3>
+      <p>
+        A dedicated platform for cosplayers to connect with other cosplayers and join events efficiently.
+        Personalized feeds, community discussions, event discovery, profiles, notifications,
+        and organizer workspaces across mobile and web.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Expo-0D1117?style=flat-square&logo=expo&logoColor=58A6FF" alt="Expo" />
+        <img src="https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react&logoColor=58A6FF" alt="React Native" />
+        <img src="https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=58A6FF" alt="Supabase" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=58A6FF" alt="PostgreSQL" />
+      </p>
+      <a href="https://cospheria.com"><b>View project →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/Miqu3lla/theramotion">🩺 TheraMotion</a>
+      </h3>
+      <p>
+        My undergraduate thesis: an AI-assisted stroke rehabilitation platform with real-time pose estimation
+        (MediaPipe BlazePose), an LSTM exercise-form classifier, and a Random Forest intensity recommender,
+        plus a PT-facing web dashboard.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=58A6FF" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Expo-0D1117?style=flat-square&logo=expo&logoColor=58A6FF" alt="Expo" />
+        <img src="https://img.shields.io/badge/MediaPipe-0D1117?style=flat-square&logo=google&logoColor=58A6FF" alt="MediaPipe" />
+        <img src="https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=58A6FF" alt="Supabase" />
+      </p>
+      <a href="https://github.com/Miqu3lla/theramotion"><b>View project →</b></a>
+    </td>
+  </tr>
+</table>
 
-## 🌱 Things I'm Currently Doing
-
-**Building TheraMotion** — my undergraduate thesis: an AI-assisted stroke rehabilitation platform with real-time pose estimation using **MediaPipe BlazePose**, an **LSTM exercise-form classifier**, and a **Random Forest intensity recommender**. The system includes a **React Native / Expo** mobile application, a **FastAPI** ML backend, **Supabase**, and a PT-facing web dashboard built with **React, TypeScript, Tailwind CSS, and Zustand**.
-
-**Building Cospheria** — a cross-platform social and community platform for cosplayers designed for safer, more meaningful digital communities. Cospheria combines personalized feeds, community discussions, events, profiles, discovery, search, notifications, and organizer workspaces across mobile and web, backed by a secure **Supabase/PostgreSQL** architecture with role- and resource-based access controls and trusted server-side operations.postgreSQL**.
-
-**Deploying LifeHub** — a personal **PERN-stack monorepo** that I use as a playground for backend engineering. I'm implementing authentication with **BetterAuth**, schema validation with **Zod**, PostgreSQL-backed services, Redis-based caching and rate limiting, and reusable backend architecture instead of relying entirely on abstractions.
-
-**Learning System Design** — focusing on how systems behave as they grow rather than only learning frameworks. I'm currently exploring **caching strategies, distributed state, rate limiting, database indexing, queues, scaling, load balancing, API design, observability, and consistency trade-offs**, while implementing smaller versions of these concepts inside my own projects.
-
-> I try to understand **why a system is designed a certain way** before reaching for another library or managed service.
-
-*Always open to collaborating on impactful web, mobile, and backend projects.*
+<p align="center">
+  <i>Always open to collaborating on impactful web, mobile, and backend projects.</i>
+</p>
 
 <br>
-
 
 ## 💻 Tech Stack
 
