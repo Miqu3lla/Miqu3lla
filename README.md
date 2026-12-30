@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Miquella — Full-stack developer. A moonlit pixel-art landscape." />
+  <img src="./assets/moonlit-banner.gif" width="100%" alt="Miquella — Full-stack developer. A moonlit pixel-art landscape." />
 </p>
 
 <p align="center">
