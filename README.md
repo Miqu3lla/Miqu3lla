@@ -50,8 +50,8 @@ I build scalable systems and full-stack experiences, explore backend engineering
 <img src="./assets/stats-heading.svg" width="100%" alt="Astral Ledger — GitHub analytics" />
 
 <p align="center">
-  <img src="./assets/github-stats.svg" width="100%" alt="GitHub contribution, commit, pull request, issue, streak, repository and star statistics" />
-  <img src="./assets/contribution-map.svg" width="100%" alt="365-day GitHub contributions calendar and recent activity" />
+  <img src="https://raw.githubusercontent.com/Miqu3lla/Miqu3lla/main/assets/github-stats.svg?v=2" />
+  <img src="https://raw.githubusercontent.com/Miqu3lla/Miqu3lla/main/assets/contribution-map.svg?v=2" />
 </p>
 
 <details>
